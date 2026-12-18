@@ -86,7 +86,7 @@ public class MIDletLoader extends URLClassLoader
 
 		try
 		{
-			System.setProperty("microedition.platform", "j2me");
+			System.setProperty("microedition.platform", "Nokia 6230i");
 			System.setProperty("microedition.profiles", "MIDP-2.0");
 			System.setProperty("microedition.configuration", "CLDC-1.0");
 			System.setProperty("microedition.locale", "en-US");
@@ -109,7 +109,7 @@ public class MIDletLoader extends URLClassLoader
 			Mobile.log(Mobile.LOG_ERROR, MIDletLoader.class.getPackage().getName() + "." + MIDletLoader.class.getSimpleName() + ": " + "Can't Read Manifest!");
 		}
 
-		properties.put("microedition.platform", "j2me");
+		properties.put("microedition.platform", "Nokia 6230i");
 		properties.put("microedition.profiles", "MIDP-2.0");
 		properties.put("microedition.configuration", "CLDC-1.0");
 		properties.put("microedition.locale", "en-US");
